@@ -3,7 +3,7 @@ class Loop < Formula
   homepage "https://useloop.sh"
   url "https://github.com/mattsegura/loop/archive/refs/tags/v4.0.0.tar.gz"
   version "4.0.0"
-  # Update sha256 after pushing tag v4.0.0 to mattsegura/loop (or install with --HEAD).
+  sha256 "f99d9d7ca6f289a0c37ec5fde775d70387119f0c163227056e5bd14a5fc3e293"
   license "AGPL-3.0-only"
   head "https://github.com/mattsegura/loop.git", branch: "main"
 
